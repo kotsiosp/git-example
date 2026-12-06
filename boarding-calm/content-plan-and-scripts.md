@@ -16,16 +16,15 @@
 | **You're not alone** | Emotional, relatable POV videos | 15% |
 
 **Format for every video**
-- Length: 15–25 seconds
+- Length: **about 20 seconds** (voiceover of about 45–50 words at a calm pace)
 - 0–2s: **hook** text on screen plus the first line of the voiceover
 - Middle: a calm explanation (voiceover and short on-screen text)
-- Then a **bridge**: one line that links this fear to the bigger picture ("every scary moment has a calm explanation")
-- Then a **call to action (CTA)**:
+- Then one short **call to action (CTA)** line, which also links this fear to the bigger picture:
   - **Free checklist CTA** (7 of 10 videos): "Grab my free flight-day checklist from the link in my bio."
   - **Comment CTA** (3 of 10 videos): "Comment CALM and I'll send you the free checklist" or a question that starts a conversation
   - **Ebook CTA**: added once the ebook launches (text and voiceover change only, the clips stay the same)
 - End: the same sign-off on every video: **"Board calm. Fly calm. ✈️"**
-- Structure: **Hook → Explanation → Bridge → CTA → Sign-off**
+- Structure: **Hook → Explanation → CTA → Sign-off**
 - Voice: calm, warm, unhurried
 - Text: Montserrat or Poppins, white with a soft shadow, kept away from the bottom of the screen (platform buttons cover it)
 - Sound: platform trending or calm ambient music at low volume, under the voiceover
@@ -43,7 +42,7 @@
 | 1 | Window: sunset over clouds | Video | 4, 8, 9 |
 | 2 | Window: wing flexing | Video | 1 |
 | 3 | Window: climbing out of clouds | Video | 2, 3 |
-| 4 | Window: city lights at night | Still | 9 |
+| 4 | Window: city lights at night | Still | (spare) |
 | 5 | Window: flaps extended | Video | 10 |
 | 6 | Window: about to land | Video | 10 |
 | 7 | Plane above clouds at sunset | Video ✅ *(done: test clip)* | 1, 7 |
@@ -66,228 +65,147 @@
 
 ---
 
-## 3. The first 10 scripts
+## 3. The first 10 scripts (20 seconds each)
+
+Each voiceover is about 45–50 words, roughly 20 seconds at a calm pace. The bridge and the call to action are merged into one short line. Extra detail goes in the on-screen text, not the voiceover.
 
 ### Script 1: Turbulence is just a bump
-**Pillar:** What was that?
+**Pillar:** What was that? · **CTA:** free checklist
 
 **Hook (on screen, 0–2s):** "The plane just dropped. Should I panic?"
 
-**Voiceover:**
-> That bump you felt? That's turbulence. It's just uneven air, like a boat on small waves or a car on a bumpy road. The wings are designed to flex, and planes are built to handle far more than normal turbulence. It feels big in your seat, but to the plane, it's routine. Keep your seatbelt on, and let it ride.
+**Voiceover (~20s):**
+> That bump you felt? It's turbulence, just uneven air, like a car on a bumpy road. The wings are built to flex, and planes handle far more than this. Uncomfortable, not dangerous. Want calm answers for every scary moment? Grab my free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Turbulence = uneven air 🌬️"
-2. "Wings are built to flex"
-3. "Uncomfortable ≠ dangerous"
-4. "Keep your seatbelt on ✅"
-
-**Shots:** #2 wing flexing (window) → #7 plane above clouds → #10 plane through clouds → end card
-**Bridge (voiceover):** "Turbulence is just one of the moments that make flying feel scary, and every one of them has a calm explanation."
-**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
-**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Turbulence = uneven air 🌬️" → "Uncomfortable ≠ dangerous" → "Free checklist ⬇️ link in bio"
+**Shots:** #2 wing flexing (window) → #7 plane above clouds → #10 plane through clouds
 **Caption:** "Turbulence feels scary, but it's just bumpy air. Save this for your next flight 💙 #fearofflying #turbulence #nervousflyer #flyinganxiety #travel"
 
 ---
 
 ### Script 2: The clunk after takeoff
-**Pillar:** What was that?
+**Pillar:** What was that? · **CTA:** free checklist
 
 **Hook:** "That loud CLUNK right after takeoff? 😳"
 
-**Voiceover:**
-> Right after takeoff, you might hear a loud clunk, or a rumble under your feet. That's just the landing gear, the wheels, folding up into the plane, and the doors closing behind them. It means everything is going exactly as planned. The wheels aren't needed in the air, so they're tucked away.
+**Voiceover (~20s):**
+> That loud clunk right after takeoff? It's the landing gear, the wheels folding up into the plane, and the doors closing behind them. It means everything is going exactly to plan. Every plane sound has a reason. Get them all in my free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Clunk + rumble = the wheels folding up"
-2. "Gear doors closing behind them"
-3. "It means: all normal ✅"
-
-**Shots:** #8 takeoff → #3 window: climbing out of clouds → end card
-**Bridge (voiceover):** "Every sound on a plane has a reason, and once you know them, they stop being scary."
-**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
-**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Clunk = the wheels folding up" → "All normal ✅" → "Free checklist ⬇️ link in bio"
+**Shots:** #8 takeoff → #3 window: climbing out of clouds
 **Caption:** "The sound that scares so many nervous flyers, explained. Tag someone who needs to know this 💙 #fearofflying #nervousflyer #aviation #flyingtips"
 
 ---
 
 ### Script 3: Why the engines go quiet after takeoff
-**Pillar:** What was that?
+**Pillar:** What was that? · **CTA:** comment
 
 **Hook:** "Why did the engines just get quieter?!"
 
-**Voiceover:**
-> Shortly after takeoff, the engines suddenly sound quieter, and it can feel like the plane is sinking. It isn't. Takeoff uses a lot of power. Once the plane is safely climbing, the pilots reduce the power to a normal climb setting. That's planned for every single flight. The plane keeps climbing smoothly.
+**Voiceover (~20s):**
+> Engines suddenly quieter after takeoff? That's planned. Takeoff needs a lot of power, so once you're safely climbing, the pilots reduce it to climb power. It can feel like sinking, but the plane keeps climbing. Comment CALM and I'll send you my free flight-day checklist. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Quieter engines = planned power change"
-2. "Takeoff power → climb power"
-3. "The plane keeps climbing ✅"
-
-**Shots:** #8 takeoff → #3 window: climbing out of clouds → #12 tiny plane in a huge sky → end card
-**Bridge (voiceover):** "Once you know what each sound and feeling means, flying gets so much calmer."
-**CTA (voiceover):** "Comment CALM and I'll send you my free flight-day checklist."
-**CTA (on screen):** "Comment CALM 💬 for the free checklist"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Takeoff power → climb power" → "Still climbing ✅" → "Comment CALM 💬 for the free checklist"
+**Shots:** #8 takeoff → #3 window: climbing out of clouds → #12 tiny plane in a huge sky
 **Caption:** "That 'sinking' feeling after takeoff is completely normal. Here's why 💙 #fearofflying #flyinganxiety #nervousflyer #travel"
 
 ---
 
 ### Script 4: Breathing for takeoff
-**Pillar:** Calm tools
+**Pillar:** Calm tools · **CTA:** save + free checklist
 
 **Hook:** "Do this during takeoff 🫁"
 
-**Voiceover:**
-> Try box breathing during takeoff. Breathe in for four. Hold for four. Breathe out for four. Hold for four. Repeat it a few times. Slow breathing tells your body you're safe, and gives your mind something to focus on until the plane settles into its climb.
+**Voiceover (~20s):**
+> Try box breathing during takeoff. Breathe in for four seconds, hold for four, breathe out for four, hold for four. Repeat a few times. Slow breathing tells your body you're safe. Save this, and grab my free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats (timed with the voice):**
-1. "Breathe in… 2… 3… 4"
-2. "Hold… 2… 3… 4"
-3. "Breathe out… 2… 3… 4"
-4. "Hold… 2… 3… 4"
-5. "Repeat 4 times 💙"
-
-**Shots:** #17 clouds from above (still, slow zoom) → #18 sunrise (still) → #1 window: sunset → end card
-**Bridge (voiceover):** "Breathing is one tool. Having a plan for the whole flight day is even better."
-**CTA (voiceover):** "Save this, and get my free flight-day checklist from the link in my bio."
-**CTA (on screen):** "Save this 📌 + free checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** a simple square that fills as each step is said: "In 4 · Hold 4 · Out 4 · Hold 4" → "Save this 📌" → "Free checklist ⬇️ link in bio"
+**Shots:** #17 clouds from above (still, slow zoom) → #18 sunrise (still) → #1 window: sunset
 **Caption:** "A simple breathing technique you can use from your seat. Save it 💙 #boxbreathing #fearofflying #anxietyrelief #flyinganxiety #calm"
+**Later idea:** a longer "breathe along with me" version (45–60s) that counts out real seconds.
 
 ---
 
 ### Script 5: What the dings mean
-**Pillar:** What was that?
+**Pillar:** What was that? · **CTA:** free checklist
 
 **Hook:** "Ding… ding. Is something wrong? 🔔"
 
-**Voiceover:**
-> Hearing chimes during a flight? They're usually the crew talking to each other, like a phone ringing between the cockpit and the cabin, or a passenger call button. Different airlines use different patterns. They're everyday communication, not alarms. If something needs your attention, the crew will tell you.
+**Voiceover (~20s):**
+> Ding… ding. Is something wrong? No. Chimes are usually the crew calling each other, like an internal phone, or a passenger call button. They're communication, not alarms. If it matters, the crew will tell you. More calm answers in my free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Chimes = crew communication"
-2. "Like an internal phone call 📞"
-3. "Not an alarm ✅"
-
-**Shots:** #14 seatbelt sign (still) → #13 night cabin aisle (still) → #15 tea on the tray (still) → end card
-**Bridge (voiceover):** "Most scary moments on a plane are just normal routines you haven't been told about."
-**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
-**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Chimes = crew communication 📞" → "Not an alarm ✅" → "Free checklist ⬇️ link in bio"
+**Shots:** #14 seatbelt sign (still) → #13 night cabin aisle (still) → #15 tea on the tray (still)
 **Caption:** "Those dings aren't alarms. Here's what they really mean 💙 #fearofflying #nervousflyer #cabincrew #flyingtips"
 
 ---
 
 ### Script 6: The barking dog sound
-**Pillar:** What was that?
+**Pillar:** What was that? · **CTA:** comment
 
 **Hook:** "Is there a DOG in the plane?! 🐕"
 
-**Voiceover:**
-> On some Airbus planes, you might hear a strange sound like a dog barking, usually while taxiing or just after the engines start. It's not a dog, and it's not a problem. It's a pump that keeps the hydraulic systems balanced, doing its job. Weird sound, completely normal.
+**Voiceover (~20s):**
+> Heard a dog barking on the plane? On some Airbus jets, that sound is a pump keeping the hydraulic systems balanced, usually while taxiing. Weird sound, completely normal. What's the strangest sound you've heard on a plane? Comment it, and I'll explain it. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Barking sound = a hydraulic pump"
-2. "Common on some Airbus planes"
-3. "Weird, but normal ✅"
-
-**Shots:** #20 plane taxiing at dawn → #13 night cabin aisle (still) → end card
-**Bridge (voiceover):** "Planes make a lot of strange sounds, and almost all of them are completely normal."
-**CTA (voiceover):** "What's the weirdest sound you've heard on a plane? Tell me in the comments, and I'll explain it."
-**CTA (on screen):** "Weirdest plane sound you've heard? 👇 Comment it"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Barking = a hydraulic pump" → "Weird, but normal ✅" → "Strangest plane sound you've heard? 👇"
+**Shots:** #20 plane taxiing at dawn → #13 night cabin aisle (still)
 **Caption:** "The 'barking dog' sound on planes, explained 🐕✈️ #fearofflying #aviation #airbus #nervousflyer #planesounds"
 
 ---
 
 ### Script 7: Can a plane fly on one engine?
-**Pillar:** How flying is kept safe
+**Pillar:** How flying is kept safe · **CTA:** free checklist
 
 **Hook:** "What if an engine stops? 😟"
 
-**Voiceover:**
-> Here's something that helps a lot of nervous flyers. Passenger jets with two engines are designed and certified to keep flying safely on just one. Pilots train for this regularly in simulators. It's very rare, but even then, the plane is built to fly to an airport and land.
+**Voiceover (~20s):**
+> What if an engine stops? Passenger jets with two engines are designed and certified to fly safely on just one, and pilots train for it regularly. The plane is built to reach an airport and land. Want a calm plan for your next flight? Free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Twin-engine jets can fly on one engine"
-2. "Pilots train for it regularly"
-3. "Built with backups ✅"
-
-**Shots:** #7 plane above clouds → #10 plane through clouds → #12 tiny plane in a huge sky → end card
-**Bridge (voiceover):** "Planes are built with backups for almost everything, and knowing that changes how flying feels."
-**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
-**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Twin-engine jets can fly on one engine" → "Pilots train for it ✅" → "Free checklist ⬇️ link in bio"
+**Shots:** #7 plane above clouds → #10 plane through clouds → #12 tiny plane in a huge sky
 **Caption:** "One of the most reassuring facts about flying 💙 #fearofflying #aviationsafety #nervousflyer #pilot"
 
 ---
 
 ### Script 8: Why the seatbelt sign is on when it's smooth
-**Pillar:** How flying is kept safe
+**Pillar:** How flying is kept safe · **CTA:** free checklist
 
 **Hook:** "The air is smooth. So why is the seatbelt sign on?"
 
-**Voiceover:**
-> Sometimes the seatbelt sign stays on even when the flight feels perfectly smooth. That's not a warning that something's wrong. It's a simple precaution. Bumpy air can't always be seen ahead, so pilots keep you belted in just in case. Keeping it fastened whenever you're seated is the easiest way to stay comfortable.
+**Voiceover (~20s):**
+> Smooth air, but the seatbelt sign is on? That's not a warning. It's a precaution, because bumpy air can't always be seen ahead. Keep your belt fastened whenever you're seated, and you'll stay comfortable. Want a calm plan for your next flight? Free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Seatbelt sign ≠ danger"
-2. "It's a precaution"
-3. "Tip: keep it on while seated ✅"
-
-**Shots:** #14 seatbelt sign (still) → #15 tea on the tray (still) → #1 window: sunset → end card
-**Bridge (voiceover):** "Small habits like this make a big difference to how calm you feel on board."
-**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
-**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Seatbelt sign ≠ danger" → "It's a precaution ✅" → "Free checklist ⬇️ link in bio"
+**Shots:** #14 seatbelt sign (still) → #15 tea on the tray (still) → #1 window: sunset
 **Caption:** "The simplest flying tip there is 💙 #fearofflying #flyingtips #nervousflyer #travel"
 
 ---
 
 ### Script 9: You're not broken (POV)
-**Pillar:** You're not alone
+**Pillar:** You're not alone · **CTA:** comment + follow
 
 **Hook:** "POV: you're the only one gripping the armrest"
 
-**Voiceover:**
-> If your heart races when the plane moves, you're not weak and you're not broken. Millions of people feel exactly like this. Fear of flying is your brain trying to protect you. It just doesn't know yet what's normal up here. And that's something you can learn, one flight at a time.
+**Voiceover (~20s):**
+> If your heart races when the plane moves, you're not weak, and you're not broken. Millions of people feel this. It's your brain trying to protect you, and it can learn what's normal up here. If this is you, comment a blue heart, and follow along. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "You're not weak."
-2. "You're not alone."
-3. "Your brain is trying to protect you."
-4. "And it can learn 💙"
-
-**Shots:** #16 sunlight through the window (still) → #4 city lights at night (still) → #19 wing tip at sunset (still) → #1 window: sunset → end card
-**Bridge (voiceover):** "You don't have to figure this out alone."
-**CTA (voiceover):** "If this is you, comment a blue heart. And follow, because we're going to work through this together."
-**CTA (on screen):** "Is this you? Comment 💙"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "You're not weak." → "You're not alone." → "Is this you? Comment 💙"
+**Shots:** #16 sunlight through the window (still) → #19 wing tip at sunset (still) → #1 window: sunset
 **Caption:** "For everyone who's ever gripped the armrest 💙 You're not alone. #fearofflying #flyinganxiety #anxiety #nervousflyer #youarenotalone"
 
 ---
 
 ### Script 10: The whirring sound before landing
-**Pillar:** What was that?
+**Pillar:** What was that? · **CTA:** free checklist
 
 **Hook:** "That whirring noise before landing? 🔊"
 
-**Voiceover:**
-> Before landing, you might hear whirring and feel the plane slow down. Look out at the wing: those are the flaps sliding out. They make the wing bigger, so the plane can fly slower and land gently. You'll often hear them after takeoff too, as they fold back in. It means the pilots are setting up for a smooth arrival.
+**Voiceover (~20s):**
+> That whirring before landing? Look at the wing. Those are the flaps sliding out, making the wing bigger so the plane can fly slower and land gently. It means the pilots are setting up a smooth arrival. Every landing sound is explained in my free checklist, link in bio. Board calm. Fly calm.
 
-**On-screen text beats:**
-1. "Whirring = flaps moving"
-2. "Bigger wing → slower, gentler landing"
-3. "Setting up for arrival ✅"
-
-**Shots:** #5 window: flaps extended → #11 descent over the coast (still) → #6 window: about to land → end card
-**Bridge (voiceover):** "When you know what's coming, landing stops feeling like a mystery."
-**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
-**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
-**Sign-off:** "Board calm. Fly calm. ✈️"
+**On-screen text:** "Whirring = flaps moving" → "Slower, gentler landing ✅" → "Free checklist ⬇️ link in bio"
+**Shots:** #5 window: flaps extended → #11 descent over the coast (still) → #6 window: about to land
 **Caption:** "Look out the window next time: you'll see this happen 👀✈️ #fearofflying #nervousflyer #aviation #flyingtips"
 
 ---
