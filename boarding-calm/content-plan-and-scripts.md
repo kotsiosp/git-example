@@ -16,10 +16,16 @@
 | **You're not alone** | Emotional, relatable POV videos | 15% |
 
 **Format for every video**
-- Length: 12–20 seconds
+- Length: 15–25 seconds
 - 0–2s: **hook** text on screen plus the first line of the voiceover
 - Middle: a calm explanation (voiceover and short on-screen text)
-- End: the same sign-off on every video: **"Board calm. Fly calm. ✈️"** plus a follow prompt
+- Then a **bridge**: one line that links this fear to the bigger picture ("every scary moment has a calm explanation")
+- Then a **call to action (CTA)**:
+  - **Free checklist CTA** (7 of 10 videos): "Grab my free flight-day checklist from the link in my bio."
+  - **Comment CTA** (3 of 10 videos): "Comment CALM and I'll send you the free checklist" or a question that starts a conversation
+  - **Ebook CTA**: added once the ebook launches (text and voiceover change only, the clips stay the same)
+- End: the same sign-off on every video: **"Board calm. Fly calm. ✈️"**
+- Structure: **Hook → Explanation → Bridge → CTA → Sign-off**
 - Voice: calm, warm, unhurried
 - Text: Montserrat or Poppins, white with a soft shadow, kept away from the bottom of the screen (platform buttons cover it)
 - Sound: platform trending or calm ambient music at low volume, under the voiceover
@@ -77,7 +83,10 @@
 4. "Keep your seatbelt on ✅"
 
 **Shots:** #2 wing flexing (window) → #7 plane above clouds → #10 plane through clouds → end card
-**Ending:** "Board calm. Fly calm. ✈️ Follow before your next flight."
+**Bridge (voiceover):** "Turbulence is just one of the moments that make flying feel scary, and every one of them has a calm explanation."
+**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
+**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "Turbulence feels scary, but it's just bumpy air. Save this for your next flight 💙 #fearofflying #turbulence #nervousflyer #flyinganxiety #travel"
 
 ---
@@ -96,7 +105,10 @@
 3. "It means: all normal ✅"
 
 **Shots:** #8 takeoff → #3 window: climbing out of clouds → end card
-**Ending:** "Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "Every sound on a plane has a reason, and once you know them, they stop being scary."
+**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
+**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "The sound that scares so many nervous flyers, explained. Tag someone who needs to know this 💙 #fearofflying #nervousflyer #aviation #flyingtips"
 
 ---
@@ -115,7 +127,10 @@
 3. "The plane keeps climbing ✅"
 
 **Shots:** #8 takeoff → #3 window: climbing out of clouds → #12 tiny plane in a huge sky → end card
-**Ending:** "Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "Once you know what each sound and feeling means, flying gets so much calmer."
+**CTA (voiceover):** "Comment CALM and I'll send you my free flight-day checklist."
+**CTA (on screen):** "Comment CALM 💬 for the free checklist"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "That 'sinking' feeling after takeoff is completely normal. Here's why 💙 #fearofflying #flyinganxiety #nervousflyer #travel"
 
 ---
@@ -136,7 +151,10 @@
 5. "Repeat 4 times 💙"
 
 **Shots:** #17 clouds from above (still, slow zoom) → #18 sunrise (still) → #1 window: sunset → end card
-**Ending:** "Save this for your next flight. Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "Breathing is one tool. Having a plan for the whole flight day is even better."
+**CTA (voiceover):** "Save this, and get my free flight-day checklist from the link in my bio."
+**CTA (on screen):** "Save this 📌 + free checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "A simple breathing technique you can use from your seat. Save it 💙 #boxbreathing #fearofflying #anxietyrelief #flyinganxiety #calm"
 
 ---
@@ -155,7 +173,10 @@
 3. "Not an alarm ✅"
 
 **Shots:** #14 seatbelt sign (still) → #13 night cabin aisle (still) → #15 tea on the tray (still) → end card
-**Ending:** "Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "Most scary moments on a plane are just normal routines you haven't been told about."
+**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
+**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "Those dings aren't alarms. Here's what they really mean 💙 #fearofflying #nervousflyer #cabincrew #flyingtips"
 
 ---
@@ -174,7 +195,10 @@
 3. "Weird, but normal ✅"
 
 **Shots:** #20 plane taxiing at dawn → #13 night cabin aisle (still) → end card
-**Ending:** "Board calm. Fly calm. ✈️ Follow for more strange plane sounds."
+**Bridge (voiceover):** "Planes make a lot of strange sounds, and almost all of them are completely normal."
+**CTA (voiceover):** "What's the weirdest sound you've heard on a plane? Tell me in the comments, and I'll explain it."
+**CTA (on screen):** "Weirdest plane sound you've heard? 👇 Comment it"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "The 'barking dog' sound on planes, explained 🐕✈️ #fearofflying #aviation #airbus #nervousflyer #planesounds"
 
 ---
@@ -193,7 +217,10 @@
 3. "Built with backups ✅"
 
 **Shots:** #7 plane above clouds → #10 plane through clouds → #12 tiny plane in a huge sky → end card
-**Ending:** "Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "Planes are built with backups for almost everything, and knowing that changes how flying feels."
+**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
+**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "One of the most reassuring facts about flying 💙 #fearofflying #aviationsafety #nervousflyer #pilot"
 
 ---
@@ -212,7 +239,10 @@
 3. "Tip: keep it on while seated ✅"
 
 **Shots:** #14 seatbelt sign (still) → #15 tea on the tray (still) → #1 window: sunset → end card
-**Ending:** "Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "Small habits like this make a big difference to how calm you feel on board."
+**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
+**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "The simplest flying tip there is 💙 #fearofflying #flyingtips #nervousflyer #travel"
 
 ---
@@ -232,7 +262,10 @@
 4. "And it can learn 💙"
 
 **Shots:** #16 sunlight through the window (still) → #4 city lights at night (still) → #19 wing tip at sunset (still) → #1 window: sunset → end card
-**Ending:** "Follow for calm, honest answers. Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "You don't have to figure this out alone."
+**CTA (voiceover):** "If this is you, comment a blue heart. And follow, because we're going to work through this together."
+**CTA (on screen):** "Is this you? Comment 💙"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "For everyone who's ever gripped the armrest 💙 You're not alone. #fearofflying #flyinganxiety #anxiety #nervousflyer #youarenotalone"
 
 ---
@@ -251,7 +284,10 @@
 3. "Setting up for arrival ✅"
 
 **Shots:** #5 window: flaps extended → #11 descent over the coast (still) → #6 window: about to land → end card
-**Ending:** "Board calm. Fly calm. ✈️"
+**Bridge (voiceover):** "When you know what's coming, landing stops feeling like a mystery."
+**CTA (voiceover):** "I put all the calm answers in one free flight-day checklist. Grab it from the link in my bio."
+**CTA (on screen):** "Free Flight-Day Calm Checklist ⬇️ link in bio"
+**Sign-off:** "Board calm. Fly calm. ✈️"
 **Caption:** "Look out the window next time: you'll see this happen 👀✈️ #fearofflying #nervousflyer #aviation #flyingtips"
 
 ---
